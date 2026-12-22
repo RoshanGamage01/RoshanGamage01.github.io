@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Roshan Gamage portfolio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1420"/>
+      <stop offset="55%" stop-color="#121c28"/>
+      <stop offset="100%" stop-color="#0a3a42"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="980" cy="140" r="180" fill="#2dd4bf" fill-opacity="0.12"/>
+  <circle cx="180" cy="520" r="140" fill="#14b8a6" fill-opacity="0.1"/>
+  <text x="80" y="210" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" fill="#f4fffd">Roshan Gamage</text>
+  <text x="80" y="280" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#9fe7df">Software developer &amp; builder · Sri Lanka</text>
+  <text x="80" y="360" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#7ec8c0">Selected public work from GitHub</text>
+  <rect x="80" y="420" width="64" height="64" rx="32" fill="#1f9aa8"/>
+  <text x="112" y="460" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#e8fbff">RG</text>
+  <text x="164" y="458" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#b7d9d4">github.com/RoshanGamage01</text>
+</svg>
