@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --port 4321",
-    "build": "next build",
-    "build:pages:root": "NEXT_PUBLIC_BASE_PATH= NEXT_PUBLIC_SITE_URL=https://roshangamage01.github.io next build",
-    "build:pages:project": "NEXT_PUBLIC_BASE_PATH=/portfolio NEXT_PUBLIC_SITE_URL=https://roshangamage01.github.io/portfolio next build",
-    "start": "npx --yes serve out -l 4321",
+    "dev": "node init && next dev --port 4321",
+    "build": "node init && next build",
+    "build:pages:root": "node init && NEXT_PUBLIC_BASE_PATH= NEXT_PUBLIC_SITE_URL=https://roshangamage01.github.io next build",
+    "build:pages:project": "node init && NEXT_PUBLIC_BASE_PATH=/portfolio NEXT_PUBLIC_SITE_URL=https://roshangamage01.github.io/portfolio next build",
+    "start": "node init && npx --yes serve out -l 4321",
     "lint": "eslint"
   },
   "dependencies": {
